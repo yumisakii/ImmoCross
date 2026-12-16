@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Politique de confidentialité de l'extension Chrome ImmoCross : données 100 % locales, vérification de licence via ExtensionPay.">
+  <title>Politique de confidentialité — ImmoCross</title>
+  <style>
+    :root {
+      --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc; --card: #ffffff;
+      --accent: #4f46e5; --accent-soft: #eef2ff; --good: #15803d;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e5e7eb; --muted: #9ca3af; --line: #1f2937; --bg: #0b1120; --card: #111827; --accent: #818cf8; --accent-soft: #1e1b4b; --good: #4ade80; }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+    .logo {
+      flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+      background: linear-gradient(135deg, #3b82f6, #7c3aed); color: #fff; font-weight: 800; font-size: 20px;
+    }
+    h1 { font-size: clamp(24px, 5vw, 32px); line-height: 1.2; margin: 0; letter-spacing: -.01em; }
+    .updated { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    .summary {
+      background: var(--accent-soft); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+      border-radius: 12px; padding: 16px 20px; margin-bottom: 32px;
+    }
+    .summary p { margin: 0 0 8px; font-weight: 600; }
+    .summary ul { margin: 0; padding-left: 20px; }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px 24px 18px; margin-bottom: 18px; }
+    h2 { font-size: 19px; margin: 20px 0 8px; }
+    h3 { font-size: 16px; margin: 18px 0 4px; }
+    p, li { color: var(--ink); }
+    ul { padding-left: 22px; }
+    li { margin: 4px 0; }
+    code { font: 14px/1.4 ui-monospace, "Cascadia Code", Consolas, monospace; background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+    a { color: var(--accent); }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0; }
+    th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+    .ok { color: var(--good); font-weight: 700; }
+    footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 32px; }
+    @media (max-width: 520px) {
+      main { padding: 24px 14px 48px; }
+      section { padding: 2px 16px 14px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">IC</div>
+    <h1>Politique de confidentialité — ImmoCross</h1>
+  </header>
+  <p class="updated">Extension Chrome ImmoCross, version 1.0.0 · Dernière mise à jour : 16 décembre 2026</p>
+
+  <div class="summary">
+    <p>En bref</p>
+    <ul>
+      <li>Les annonces que vous consultez restent <strong>dans votre navigateur</strong> : rien n'est envoyé à un serveur.</li>
+      <li>La seule communication externe sert à <strong>vérifier votre licence Pro</strong> auprès d'ExtensionPay (et Stripe lors du paiement).</li>
+      <li>Aucune publicité, aucun traceur, aucune revente de données.</li>
+      <li>Vous pouvez tout effacer à tout moment.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>1. Stockage 100 % local des annonces</h2>
+    <p>
+      Lorsque vous consultez une annonce immobilière sur <strong>Leboncoin</strong> (<code>www.leboncoin.fr</code>) ou
+      <strong>SeLoger</strong> (<code>www.seloger.com</code>), ImmoCross lit les informations de l'annonce affichée
+      afin de vous présenter son historique de prix, les doublons entre portails et une estimation de la marge de négociation.
+    </p>
+    <h3>Données enregistrées</h3>
+    <ul>
+      <li>les caractéristiques de l'annonce : titre, description, prix, surface, nombre de pièces, type de bien, ville, code postal, coordonnées approximatives, classe énergie, nom et type d'annonceur, adresse de l'annonce et date de publication ;</li>
+      <li>l'historique des prix observés et les dates auxquelles vous avez consulté l'annonce ;</li>
+      <li>les rapprochements calculés entre annonces (doublons, republications).</li>
+    </ul>
+    <h3>Où et comment</h3>
+    <p>
+      Ces données sont enregistrées <strong>exclusivement en local</strong>, dans votre navigateur, via
+      <code>IndexedDB</code>. Votre statut d'offre (Gratuit ou Pro) est conservé dans <code>chrome.storage.local</code>.
+      Tous les calculs (prix moyen au m², détection de doublons, score de négociation) sont faits sur votre ordinateur.
+    </p>
+    <p>
+      <span class="ok">Aucune annonce, aucun historique de prix ni aucun historique de navigation n'est envoyé vers un serveur externe</span>,
+      ni vers l'éditeur d'ImmoCross, ni vers un tiers. L'extension ne lit que les pages d'annonces de Leboncoin et de SeLoger ;
+      elle n'a pas accès aux autres sites que vous visitez.
+    </p>
+    <p>
+      Note technique : sur Leboncoin, lorsque vous passez d'une annonce à l'autre sans recharger la page, l'extension peut
+      relire l'annonce affichée directement auprès de <code>www.leboncoin.fr</code>, exactement comme le ferait votre navigateur.
+      Aucune donnée n'est transmise à un autre site à cette occasion.
+    </p>
+  </section>
+
+  <section>
+    <h2>2. Vérification de la licence Pro</h2>
+    <p>
+      L'offre Pro (abonnement mensuel ou licence à vie) est gérée par <a href="https://extensionpay.com" rel="noopener">ExtensionPay</a>,
+      qui s'appuie sur <a href="https://stripe.com" rel="noopener">Stripe</a> pour le paiement. L'extension communique uniquement avec
+      <code>https://extensionpay.com</code> afin de vérifier le statut de votre licence Pro.
+    </p>
+    <ul>
+      <li><strong>Ce qui est échangé :</strong> un identifiant technique aléatoire, créé par ExtensionPay la première fois que vous ouvrez la page de paiement, qui permet de savoir si ce navigateur dispose d'une licence Pro. Aucune annonce ni donnée de navigation n'est transmise.</li>
+      <li><strong>Quand :</strong> au démarrage du navigateur, à l'ouverture du popup et pendant l'utilisation (au plus une fois toutes les 6 heures), après un paiement et lorsque vous cliquez sur « Vérifier mon achat ». Un utilisateur de l'offre gratuite qui n'a jamais ouvert la page de paiement ne déclenche aucun échange.</li>
+      <li><strong>Paiement :</strong> il se déroule sur les pages d'ExtensionPay et de Stripe, dans un onglet séparé. Votre adresse e-mail et vos données bancaires y sont saisies et traitées par ces prestataires, selon leurs propres politiques de confidentialité.</li>
+      <li><strong>Ce que l'extension conserve :</strong> l'identifiant technique ci-dessus et votre statut d'offre (Pro ou non, type d'offre, date de paiement et date de fin éventuelle). <span class="ok">Aucune adresse e-mail ni donnée bancaire n'est stockée par l'extension.</span></li>
+    </ul>
+    <p>
+      L'identifiant technique est enregistré dans <code>chrome.storage.sync</code> : si la synchronisation Chrome est activée,
+      Chrome le recopie sur vos autres appareils, ce qui permet de retrouver votre licence. Le contenu de vos annonces n'est jamais synchronisé.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Suppression de vos données</h2>
+    <p>Vous gardez le contrôle total de vos données :</p>
+    <ul>
+      <li><strong>Depuis le popup :</strong> le bouton « Vider », en bas du popup, efface définitivement toutes les annonces enregistrées, leur historique de prix et les doublons. Chaque annonce peut aussi être supprimée individuellement depuis l'onglet « Mes annonces ».</li>
+      <li><strong>En désinstallant l'extension :</strong> Chrome supprime alors l'ensemble des données d'ImmoCross (annonces, historique, statut de licence, identifiant technique).</li>
+    </ul>
+    <p>
+      Les données de paiement détenues par ExtensionPay et Stripe relèvent de ces prestataires ; vous pouvez gérer ou résilier
+      votre abonnement depuis le popup (« Gérer mon abonnement ») ou nous contacter pour toute demande.
+    </p>
+  </section>
+
+  <section>
+    <h2>4. Permissions demandées et pourquoi</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>Utilisation</th></tr></thead>
+        <tbody>
+          <tr><td><code>storage</code></td><td>Conserver votre statut d'offre et l'identifiant de licence ExtensionPay.</td></tr>
+          <tr><td><code>unlimitedStorage</code></td><td>Permettre à la base locale d'annonces de dépasser le quota par défaut du navigateur.</td></tr>
+          <tr><td><code>www.leboncoin.fr</code>, <code>www.seloger.com</code></td><td>Lire l'annonce affichée et afficher le panneau d'analyse sur la page.</td></tr>
+          <tr><td><code>extensionpay.com</code></td><td>Vérifier la licence Pro et détecter la fin d'un paiement.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Ce que nous ne faisons pas</h2>
+    <ul>
+      <li>Aucune publicité, aucun outil de statistiques ou de suivi (analytics), aucun cookie déposé par l'extension.</li>
+      <li>Aucune vente, location ou cession de données à des tiers.</li>
+      <li>Aucune utilisation des données à des fins sans rapport avec la fonction de l'extension, ni pour évaluer une solvabilité ou accorder un crédit.</li>
+      <li>Aucun code distant : tout le code exécuté est inclus dans l'extension publiée sur le Chrome Web Store.</li>
+    </ul>
+    <p>L'utilisation des données respecte la <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" rel="noopener">politique d'utilisation limitée</a> du Chrome Web Store.</p>
+  </section>
+
+  <section>
+    <h2>6. Vos droits (RGPD)</h2>
+    <p>
+      Les annonces étant stockées uniquement sur votre appareil, l'éditeur d'ImmoCross n'y a pas accès et ne peut ni les consulter,
+      ni les modifier : vous les gérez directement depuis l'extension. Pour les données de licence, vous disposez d'un droit d'accès,
+      de rectification, d'effacement, de limitation, d'opposition et de portabilité ; écrivez-nous à l'adresse ci-dessous.
+      Vous pouvez également introduire une réclamation auprès de la <a href="https://www.cnil.fr" rel="noopener">CNIL</a>.
+    </p>
+    <p>
+      Base légale : l'exécution du service que vous demandez en installant l'extension (analyse locale des annonces) et,
+      pour l'offre Pro, l'exécution du contrat d'abonnement ou d'achat.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Modifications</h2>
+    <p>
+      Toute modification de cette politique sera publiée sur cette page, avec une nouvelle date de mise à jour. Si une évolution
+      de l'extension modifiait la manière dont vos données sont traitées, votre accord serait demandé au préalable.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Contact</h2>
+    <p>Pour toute question sur cette politique ou sur vos données :
+      <a href="mailto:jonathan.devaulchier.dev@gmail.com">jonathan.devaulchier.dev@gmail.com</a></p>
+  </section>
+
+  <footer>ImmoCross — extension pour Google Chrome</footer>
+</main>
+</body>
+</html>
